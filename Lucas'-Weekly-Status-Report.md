@@ -15,6 +15,14 @@
 * No issues/roadblocks this week
 
 
-## 09.17.2021
+## 09.24.2021
+
+* Created the initial user interface for the application
+* More documentation/api research
+* Created firebase database and connected to app
+* Attempted to grab data from api and upload to database (decided against it due to weird formatting of ingredients)
+* Next Sprint will focus on the creation, uploading, and displaying of custom recipes on the app
+
+## 09..2021
 
 Next week
