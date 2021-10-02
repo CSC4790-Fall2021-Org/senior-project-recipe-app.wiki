@@ -23,6 +23,10 @@
 * Attempted to grab data from api and upload to database (decided against it due to weird formatting of ingredients)
 * Next Sprint will focus on the creation, uploading, and displaying of custom recipes on the app
 
-## 09..2021
+## 10.01.2021
 
-Next week
+* Added Prefab button for creating new recipes
+* Created a form page (though still working out how to connect it to the prefab through the navigation)
+* Form page contains key information to fill out, such as recipe name, ingredients, etc
+* Current challenges are figuring out how to get that information to be stored on firebase, how to allow the user to upload images, proper way to structure the ingredients form so that there won't be duplicates of the same ingredient, and that the amount can be consistent
+* Will probably start with using metric system for measurements and add a conversion later on
