@@ -30,3 +30,9 @@
 * Form page contains key information to fill out, such as recipe name, ingredients, etc
 * Current challenges are figuring out how to get that information to be stored on firebase, how to allow the user to upload images, proper way to structure the ingredients form so that there won't be duplicates of the same ingredient, and that the amount can be consistent
 * Will probably start with using metric system for measurements and add a conversion later on
+
+## 10.08.2021
+
+* Pretty unproductive week due to midterms and project deadline at internship
+* Filling out the form now creates a new text block on the home screen with all the key information
+* Trying to figure out how to allow the user to click to edit existing recipes
