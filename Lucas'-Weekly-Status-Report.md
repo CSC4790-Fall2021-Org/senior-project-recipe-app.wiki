@@ -36,3 +36,10 @@
 * Pretty unproductive week due to midterms and project deadline at internship
 * Filling out the form now creates a new text block on the home screen with all the key information
 * Trying to figure out how to allow the user to click to edit existing recipes
+
+## 10.22.2021
+
+* Swapped from local storage using Shared Preferences to Firebase, and started implementing SQLite
+* Added functionality and form to edit recipe data
+* Streamlined the process for adding ingredients
+* Current challenges mainly with async await not uploading the data to Firebase.
