@@ -43,3 +43,9 @@
 * Added functionality and form to edit recipe data
 * Streamlined the process for adding ingredients
 * Current challenges mainly with async await not uploading the data to Firebase.
+
+## 10.29.2021
+
+* Submitting recipe now properly uploads to Firebase
+* Homepage properly renders existing recipes
+* Challenges on how to structure data such that recipes can be filtered
