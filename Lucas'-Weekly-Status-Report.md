@@ -49,3 +49,9 @@
 * Submitting recipe now properly uploads to Firebase
 * Homepage properly renders existing recipes
 * Challenges on how to structure data such that recipes can be filtered
+
+## 11.05.2021
+
+* Off-week, focused on some interviews/other class/work projects
+* Cleaned up code structure
+* Explored how other applications filtered data
