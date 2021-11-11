@@ -55,3 +55,11 @@
 * Off-week, focused on some interviews/other class/work projects
 * Cleaned up code structure
 * Explored how other applications filtered data
+
+## 11.12.2021
+
+* Refactored code, remade the UI/screens
+* Able to edit/delete recipes
+* Pictures added to the recipes
+* Required to enter information on the recipes
+* Started inventory screen and search/filtering functions (not working atm)
