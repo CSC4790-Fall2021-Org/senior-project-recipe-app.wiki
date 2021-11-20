@@ -63,3 +63,9 @@
 * Pictures added to the recipes
 * Required to enter information on the recipes
 * Started inventory screen and search/filtering functions (not working atm)
+
+## 11.12.2021
+
+* Having issues getting the inventory and search/filter functions to work
+* Browsed forums/wikis to find solution
+* Hopefully something works by next week
