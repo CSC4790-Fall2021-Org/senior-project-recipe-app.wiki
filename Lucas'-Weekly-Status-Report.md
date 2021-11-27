@@ -64,8 +64,14 @@
 * Required to enter information on the recipes
 * Started inventory screen and search/filtering functions (not working atm)
 
-## 11.12.2021
+## 11.19.2021
 
 * Having issues getting the inventory and search/filter functions to work
 * Browsed forums/wikis to find solution
 * Hopefully something works by next week
+
+## 11.26.2021
+
+* Probably some dependency problems with firebase and material UI, as adding the filtering functions prevents the code from running properly
+* Mainly focused on cleaning up existing code and fixing some minor bugs
+* Backend functions to keep database content consistent with each other
