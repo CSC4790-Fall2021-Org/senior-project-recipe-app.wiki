@@ -75,3 +75,9 @@
 * Probably some dependency problems with firebase and material UI, as adding the filtering functions prevents the code from running properly
 * Mainly focused on cleaning up existing code and fixing some minor bugs
 * Backend functions to keep database content consistent with each other
+
+## 12.03.2021
+
+* Added cross platform functionality for web app and iOS
+* Attempted to fix the filtering functions
+* Added tags in the backend to be used for future development (sweet and savory dishes, etc)
